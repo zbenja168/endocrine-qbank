@@ -571,6 +571,53 @@
       "tier": "core"
     },
     {
+      "id": "endopic-18-01",
+      "topicId": "hyperparathyroidism",
+      "topicName": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+      "stem": "A 56-year-old woman has diffuse bone pain, two prior kidney stones and chronic constipation. Serum creatinine is normal. A radiograph of her femur is shown. Biopsy of the lesions at the arrows would most likely show which finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Giant cells in a hemosiderin-laden fibrous stroma"
+        },
+        {
+          "label": "B",
+          "text": "Lobules of hyaline cartilage with bland chondrocytes"
+        },
+        {
+          "label": "C",
+          "text": "Mosaic lamellar bone with prominent cement lines"
+        },
+        {
+          "label": "D",
+          "text": "Sheets of atypical plasma cells with eccentric nuclei"
+        },
+        {
+          "label": "E",
+          "text": "Small round blue cells with Homer Wright rosettes"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The radiograph shows well-defined lytic (cystic) lesions in the femoral shaft. With stones, constipation and bone pain, this is osteitis fibrosa cystica from primary hyperparathyroidism. The lesions are brown tumors: PTH-driven osteoclast resorption, with hemorrhage leaving hemosiderin in fibrous stroma and many osteoclast-type giant cells.",
+        "whyCorrect": "Chronic high PTH makes osteoblasts express RANK-L, which activates osteoclasts. The resulting resorption cavities fill with fibrous tissue and bleed, and hemosiderin gives the 'brown' color. They are reactive lesions, not true neoplasms.",
+        "whyWrongByChoice": {
+          "B": "Hyaline cartilage lobules describe an enchondroma, a benign cartilage tumor unrelated to PTH excess.",
+          "C": "A mosaic pattern with cement lines is Paget disease of bone, which raises alkaline phosphatase but not calcium or PTH.",
+          "D": "Plasma-cell sheets indicate multiple myeloma. It also causes hypercalcemia and lytic lesions, but it typically presents with renal failure and anemia rather than recurrent stones.",
+          "E": "Small round blue cells with rosettes describe neuroblastoma or Ewing-family tumors of children, not a hypercalcemic adult."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-18-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_18.json"
+    },
+    {
       "id": "en19-001",
       "stem": "A 47-year-old woman develops perioral tingling and painful hand cramps 18 hours after total thyroidectomy for papillary thyroid carcinoma. She is anxious and irritable. Tapping her cheek just in front of the ear produces a twitch of the facial muscles. Which of the following is the most likely cause of her symptoms?",
       "choices": [

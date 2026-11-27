@@ -1139,6 +1139,147 @@
       "tier": "core"
     },
     {
+      "id": "endopic-05-01",
+      "topicId": "histology-of-the-endocrine-system",
+      "topicName": "Histology of the Endocrine System",
+      "stem": "An H&E section from a gland in the anterior neck is shown. Its predominant epithelial cells secrete which hormone?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aldosterone"
+        },
+        {
+          "label": "B",
+          "text": "Calcitonin"
+        },
+        {
+          "label": "C",
+          "text": "Cortisol"
+        },
+        {
+          "label": "D",
+          "text": "Parathyroid hormone"
+        },
+        {
+          "label": "E",
+          "text": "Thyroxine (T4)"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The section shows many round follicles of varying size, lined by a single layer of low epithelium and filled with homogeneous pink colloid. This is thyroid. The follicular epithelial cells make thyroid hormone (T4 and T3), which is stored in the colloid.",
+        "whyCorrect": "Follicular cells make thyroglobulin, which is iodinated and stored in the colloid. When thyroid hormone is needed, they take the colloid back up and secrete T4 (and some T3).",
+        "whyWrongByChoice": {
+          "A": "Aldosterone comes from the zona glomerulosa of the adrenal cortex, which has no colloid follicles.",
+          "B": "Calcitonin comes from parafollicular (C) cells: scattered, few cells beside the follicles, not the main lining cells.",
+          "C": "Cortisol comes from the zona fasciculata: cords of pale, lipid-filled cells, not follicles.",
+          "D": "PTH comes from parathyroid chief cells in solid sheets with fat, not from colloid follicles."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-05-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_05.json"
+    },
+    {
+      "id": "endopic-05-02",
+      "topicId": "histology-of-the-endocrine-system",
+      "topicName": "Histology of the Endocrine System",
+      "stem": "A small nodule removed during neck surgery is sectioned and stained with H&E. Which organ is shown?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adrenal cortex"
+        },
+        {
+          "label": "B",
+          "text": "Anterior pituitary"
+        },
+        {
+          "label": "C",
+          "text": "Parathyroid gland"
+        },
+        {
+          "label": "D",
+          "text": "Thymus"
+        },
+        {
+          "label": "E",
+          "text": "Thyroid gland"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The section shows sheets of small, dark, compact cells, a cluster of larger cells with pink (eosinophilic) cytoplasm, and scattered fat cells. Chief cells, oxyphil cells and adipose cells are the three parts of the parathyroid gland.",
+        "whyCorrect": "Chief cells, which make PTH, form sheets of small cells with little cytoplasm. Oxyphil cells are larger and eosinophilic, appear in clusters and increase with age. Interspersed adipocytes are typical of the adult parathyroid.",
+        "whyWrongByChoice": {
+          "A": "Adrenal cortex is arranged in three zones, including cords of pale, lipid-laden fasciculata cells; it has no oxyphil clusters.",
+          "B": "Anterior pituitary has a mix of acidophils, basophils and chromophobes in cords around sinusoids, without fat.",
+          "D": "Thymus has a lymphocyte-rich cortex and medulla with Hassall corpuscles.",
+          "E": "Thyroid is made of colloid-filled follicles, which are absent here."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-05-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_05.json"
+    },
+    {
+      "id": "endopic-05-04",
+      "topicId": "histology-of-the-endocrine-system",
+      "topicName": "Histology of the Endocrine System",
+      "stem": "This H&E section shows the full thickness of the outer region of a gland, with the capsule at the top. The cells forming the thick middle zone of the field mainly secrete which hormone?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aldosterone"
+        },
+        {
+          "label": "B",
+          "text": "Cortisol"
+        },
+        {
+          "label": "C",
+          "text": "Dehydroepiandrosterone"
+        },
+        {
+          "label": "D",
+          "text": "Epinephrine"
+        },
+        {
+          "label": "E",
+          "text": "Norepinephrine"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "This is adrenal cortex. Under the capsule is a thin band of small clustered cells (zona glomerulosa). The thick middle zone has long cords of large, pale, lipid-filled cells (zona fasciculata). The deeper, darker pink cells are the zona reticularis. The fasciculata makes glucocorticoids, chiefly cortisol.",
+        "whyCorrect": "Zona fasciculata cells are full of lipid droplets (cholesterol for steroid synthesis), which makes their cytoplasm look clear and foamy. They are arranged in radial cords and secrete cortisol under ACTH control.",
+        "whyWrongByChoice": {
+          "A": "Aldosterone comes from the thin outer zona glomerulosa just beneath the capsule.",
+          "C": "DHEA and other adrenal androgens come from the innermost zona reticularis (the darker bottom band).",
+          "D": "Epinephrine comes from chromaffin cells of the adrenal medulla, which lies deep to this cortical field.",
+          "E": "Norepinephrine is also a medullary (chromaffin cell) product, not a cortical one."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-05-04.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_05.json"
+    },
+    {
       "id": "en02-001",
       "stem": "A 46-year-old woman reports that she has been bumping into objects at the edges of her vision for several months. Formal testing shows loss of the outer visual fields in both eyes. MRI demonstrates a mass filling and expanding the sella turcica. Compression of which structure best explains her visual findings?",
       "choices": [

@@ -2273,6 +2273,100 @@
       "topicId": "multiple-endocrine-neoplasia-syndromes",
       "topicName": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
       "tier": "core"
+    },
+    {
+      "id": "endopic-15-02",
+      "topicId": "multiple-endocrine-neoplasia-syndromes",
+      "topicName": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+      "stem": "A 34-year-old man undergoes resection of a 4-cm adrenal mass. A representative section is shown. Which is the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adrenocortical adenoma"
+        },
+        {
+          "label": "B",
+          "text": "Adrenocortical carcinoma"
+        },
+        {
+          "label": "C",
+          "text": "Metastatic renal cell carcinoma"
+        },
+        {
+          "label": "D",
+          "text": "Neuroblastoma"
+        },
+        {
+          "label": "E",
+          "text": "Pheochromocytoma"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "The tumor cells are arranged in well-defined round nests (Zellballen) separated by a delicate fibrovascular network, the classic architecture of pheochromocytoma; the nests are surrounded by sustentacular cells. In MEN2A and MEN2B, pheochromocytoma must be excluded with plasma free or urinary fractionated metanephrines before thyroidectomy or other surgery.",
+        "whyCorrect": "Nests of chromaffin cells (Zellballen) in a fine vascular stroma are characteristic of pheochromocytoma.",
+        "whyWrongByChoice": {
+          "A": "Adrenocortical adenoma is composed of lipid-rich, clear cortical cells in cords resembling zona fasciculata, without the Zellballen pattern.",
+          "B": "Adrenocortical carcinoma shows sheets of pleomorphic cortical cells with necrosis and frequent mitoses.",
+          "C": "Metastatic renal cell carcinoma shows clear cells with empty cytoplasm in alveolar groups, usually with a known kidney primary.",
+          "D": "Neuroblastoma is a tumor of young children made of small round blue cells with Homer Wright rosettes."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-15-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_15.json"
+    },
+    {
+      "id": "endopic-15-03",
+      "topicId": "multiple-endocrine-neoplasia-syndromes",
+      "topicName": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+      "stem": "A 15-year-old is evaluated for the oral findings shown. Germline genetic testing would most likely show a pathogenic variant in which gene?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "MEN1"
+        },
+        {
+          "label": "B",
+          "text": "NF1"
+        },
+        {
+          "label": "C",
+          "text": "RET"
+        },
+        {
+          "label": "D",
+          "text": "STK11"
+        },
+        {
+          "label": "E",
+          "text": "VHL"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The photographs show thickened, bumpy lips and nodular mucosal neuromas on the gingiva and tongue (arrows). Mucosal neuromas and thickened lips are the visible phenotype of MEN2B, caused by activating germline RET mutations (classically M918T). MEN2B carries a very early, aggressive medullary thyroid carcinoma risk plus pheochromocytoma, marfanoid habitus, and intestinal ganglioneuromatosis.",
+        "whyCorrect": "Mucosal neuromas of the lips and tongue point to MEN2B, a gain-of-function RET proto-oncogene syndrome.",
+        "whyWrongByChoice": {
+          "A": "MEN1 (menin loss) causes parathyroid, pituitary, and pancreatic/duodenal neuroendocrine tumors, without mucosal neuromas.",
+          "B": "NF1 causes cafe-au-lait macules, cutaneous neurofibromas, and Lisch nodules, not oral mucosal neuromas with thickened lips.",
+          "D": "STK11 causes Peutz-Jeghers syndrome, with flat pigmented macules on the lips and buccal mucosa and hamartomatous GI polyps, not raised neuromas.",
+          "E": "VHL causes hemangioblastomas, clear cell renal carcinoma, and pheochromocytoma, but no mucosal neuromas or medullary thyroid carcinoma."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-15-03.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_15.json"
     }
   ]
 }

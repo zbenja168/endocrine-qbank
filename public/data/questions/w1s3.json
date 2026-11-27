@@ -571,6 +571,53 @@
       "tier": "core"
     },
     {
+      "id": "endopic-08-01",
+      "topicId": "hyperpituitarism",
+      "topicName": "Hyperpituitarism",
+      "stem": "A 38-year-old woman has had headaches for several months. A sagittal contrast-enhanced T1 MRI of her head is shown (arrow). Which visual field defect is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bitemporal hemianopia"
+        },
+        {
+          "label": "B",
+          "text": "Central scotoma in one eye"
+        },
+        {
+          "label": "C",
+          "text": "Contralateral homonymous hemianopia"
+        },
+        {
+          "label": "D",
+          "text": "Homonymous superior quadrantanopia"
+        },
+        {
+          "label": "E",
+          "text": "Monocular complete blindness"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The MRI shows a large enhancing sellar mass extending up out of the sella toward the optic chiasm: a pituitary macroadenoma (10 mm or larger). Pressing upward on the chiasm damages the crossing nasal retinal fibers, causing bitemporal hemianopia.",
+        "whyCorrect": "The fibers from each nasal hemiretina carry the temporal visual fields, and they cross in the chiasm right above the sella. A suprasellar adenoma compresses them first, causing loss of both temporal fields.",
+        "whyWrongByChoice": {
+          "B": "A central scotoma in one eye suggests optic neuritis or a lesion of one optic nerve, not chiasmal compression.",
+          "C": "Homonymous hemianopia comes from an optic tract, radiation or occipital lesion behind the chiasm.",
+          "D": "A homonymous superior quadrantanopia (pie in the sky) comes from a temporal lobe (Meyer loop) lesion.",
+          "E": "Complete blindness in one eye means an optic nerve or retinal lesion in front of the chiasm."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-08-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_08.json"
+    },
+    {
       "id": "en09-001",
       "stem": "A 29-year-old woman is evaluated 6 weeks after delivering twins. Her delivery was complicated by a large postpartum hemorrhage. She reports exhaustion, dry skin, and hair loss, and says she had to stop breastfeeding because no milk was produced. Her blood pressure is 94/56 mm Hg and her pulse is irregular. Which of the following is the most likely cause of her findings?",
       "choices": [
@@ -1705,6 +1752,100 @@
       "topicName": "Growth Hormone Deficiency and Excess",
       "tier": "core",
       "hy": true
+    },
+    {
+      "id": "endopic-07-01",
+      "topicId": "growth-hormone-deficiency-and-excess",
+      "topicName": "Growth Hormone Deficiency and Excess",
+      "stem": "A 42-year-old man is photographed at a clinic visit. Which serum test is the best initial screen for the cause of his appearance?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Insulin-like growth factor 1"
+        },
+        {
+          "label": "B",
+          "text": "Late-night salivary cortisol"
+        },
+        {
+          "label": "C",
+          "text": "Prolactin"
+        },
+        {
+          "label": "D",
+          "text": "Random growth hormone"
+        },
+        {
+          "label": "E",
+          "text": "Thyroid-stimulating hormone"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The photos show acromegaly: coarse facial features, frontal bossing, a large nose, thick lips and a prominent jaw (prognathism). GH excess is screened with serum IGF-1, which stays stable through the day, unlike pulsatile GH.",
+        "whyCorrect": "IGF-1 is made by the liver in response to GH and reflects the average GH secretion. An elevated IGF-1 is the best initial test for acromegaly. If it is high, a GH suppression test with an oral glucose load confirms the diagnosis.",
+        "whyWrongByChoice": {
+          "B": "Late-night salivary cortisol screens for Cushing syndrome, which gives a round, plethoric face, not bony overgrowth.",
+          "C": "Prolactin excess causes galactorrhea and hypogonadism, not acral and facial bony enlargement.",
+          "D": "Random GH is unreliable because GH is pulsatile and can be normal or high in healthy people.",
+          "E": "TSH tests thyroid function; hypothyroidism can coarsen facial features but does not enlarge the jaw and nose."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-07-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_07.json"
+    },
+    {
+      "id": "endopic-07-02",
+      "topicId": "growth-hormone-deficiency-and-excess",
+      "topicName": "Growth Hormone Deficiency and Excess",
+      "stem": "The two hands at the right and bottom of the photo belong to a 50-year-old man; the hand at the upper left is a physician's, shown for comparison. Which test best confirms the most likely diagnosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cosyntropin stimulation with cortisol levels"
+        },
+        {
+          "label": "B",
+          "text": "Insulin-induced hypoglycemia stimulation test"
+        },
+        {
+          "label": "C",
+          "text": "Oral glucose load with serial GH levels"
+        },
+        {
+          "label": "D",
+          "text": "Overnight low-dose dexamethasone suppression"
+        },
+        {
+          "label": "E",
+          "text": "Water deprivation with desmopressin challenge"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The patient's hands are much larger and broader than the comparison hand, with thick, spade-like fingers: acral enlargement from acromegaly. After an elevated IGF-1, GH excess is confirmed by the GH suppression test. An oral glucose load normally suppresses GH; in acromegaly it fails to.",
+        "whyCorrect": "Glucose normally suppresses GH secretion. In a GH-secreting adenoma, GH stays high after an oral glucose load. This confirms the diagnosis before pituitary MRI.",
+        "whyWrongByChoice": {
+          "A": "Cosyntropin stimulation tests for adrenal insufficiency.",
+          "B": "Insulin-induced hypoglycemia is a provocative test for GH deficiency, the opposite problem.",
+          "D": "Low-dose dexamethasone suppression screens for Cushing syndrome.",
+          "E": "Water deprivation with desmopressin evaluates diabetes insipidus."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-07-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_07.json"
     }
   ]
 }

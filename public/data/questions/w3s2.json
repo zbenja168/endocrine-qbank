@@ -1146,6 +1146,53 @@
       "hy": true
     },
     {
+      "id": "endopic-23-01",
+      "topicId": "structure-and-function-of-the-endocrine-pancreas",
+      "topicName": "Structure and Function of the Endocrine Pancreas",
+      "stem": "An H&E-stained section of normal adult pancreas is shown. The most numerous cell type within the structures marked by the arrows secretes which product?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Glucagon"
+        },
+        {
+          "label": "B",
+          "text": "Insulin"
+        },
+        {
+          "label": "C",
+          "text": "Pancreatic polypeptide"
+        },
+        {
+          "label": "D",
+          "text": "Somatostatin"
+        },
+        {
+          "label": "E",
+          "text": "Trypsinogen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The arrows mark islets of Langerhans: pale-staining, rounded clusters of endocrine cells sitting among the darker, basophilic exocrine acini. Beta cells are the largest population of islet cells and secrete insulin.",
+        "whyCorrect": "The pale clusters are islets (the endocrine pancreas); beta cells make up most of each islet, so insulin is the dominant islet product.",
+        "whyWrongByChoice": {
+          "A": "Glucagon comes from alpha cells, a smaller islet population than beta cells.",
+          "C": "Pancreatic polypeptide comes from the sparse PP (gamma) cells.",
+          "D": "Somatostatin comes from delta cells, a minor islet population.",
+          "E": "Trypsinogen is made by the surrounding dark-staining exocrine acinar cells, not by the pale islet clusters."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-23-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_23.json"
+    },
+    {
       "id": "en24-001",
       "stem": "A 13-year-old boy is brought to the emergency department with rapid deep breathing, excessive thirst, frequent urination, and 6 kg of unintentional weight loss over 3 weeks despite eating more than usual. He is thin and appears dehydrated. Plasma glucose is 486 mg/dL, and serum and urine ketones are elevated. Which of the following additional laboratory findings would most strongly support type 1 rather than type 2 diabetes in this patient?",
       "choices": [
@@ -1726,6 +1773,53 @@
       "tier": "core"
     },
     {
+      "id": "endopic-24-01",
+      "topicId": "type-1-diabetes-mellitus",
+      "topicName": "Type 1 Diabetes Mellitus (T1DM)",
+      "stem": "Pancreatic tissue immunostained for insulin (red-brown) is shown from an organ donor without diabetes (left) and from a patient with recent-onset diabetes (right). Which serum pattern is most expected in the patient?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "High C-peptide with no islet autoantibodies"
+        },
+        {
+          "label": "B",
+          "text": "High insulin with suppressed C-peptide"
+        },
+        {
+          "label": "C",
+          "text": "High proinsulin and high C-peptide"
+        },
+        {
+          "label": "D",
+          "text": "Low C-peptide with anti-GAD65 antibodies"
+        },
+        {
+          "label": "E",
+          "text": "Normal C-peptide with insulin-receptor antibodies"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The left panel shows a normal islet packed with insulin-positive beta cells; the right shows only a few scattered insulin-positive cells, i.e. near-total beta-cell loss. That is type 1 diabetes: T- and B-lymphocyte-mediated autoimmune destruction of beta cells, marked by islet autoantibodies (anti-GAD65, IA-2, ZnT8) and low C-peptide.",
+        "whyCorrect": "Autoimmune beta-cell destruction leaves little endogenous insulin (so low C-peptide), and islet autoantibodies such as anti-GAD65 confirm the autoimmune cause.",
+        "whyWrongByChoice": {
+          "A": "High C-peptide without autoantibodies fits insulin-resistant type 2 diabetes with preserved beta-cell mass.",
+          "B": "High insulin with suppressed C-peptide indicates exogenous insulin, not beta-cell loss.",
+          "C": "High proinsulin and C-peptide reflect autonomous beta-cell secretion (e.g. insulinoma), the opposite of what is shown.",
+          "E": "Insulin-receptor antibodies cause severe insulin resistance with intact beta cells, not the loss of insulin-positive cells seen here."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-24-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_24.json"
+    },
+    {
       "id": "en25-001",
       "stem": "A 58-year-old woman is evaluated after routine screening shows a fasting plasma glucose of 134 mg/dL, confirmed at 140 mg/dL on repeat testing. She feels mildly tired but denies polyuria, polydipsia, or weight loss. Her BMI is 32 kg/m2 with recent central weight gain, and her mother and older brother have diabetes. Which of the following additional physical examination findings would most strongly support underlying insulin resistance?",
       "choices": [
@@ -2302,6 +2396,53 @@
       "topicId": "type-2-diabetes-mellitus",
       "topicName": "Type 2 Diabetes Mellitus (T2D)",
       "tier": "core"
+    },
+    {
+      "id": "endopic-25-01",
+      "topicId": "type-2-diabetes-mellitus",
+      "topicName": "Type 2 Diabetes Mellitus (T2D)",
+      "stem": "A 15-year-old boy comes for a sports physical. His axillae are shown. This finding most directly reflects which underlying state?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Autoimmune destruction of pancreatic beta cells"
+        },
+        {
+          "label": "B",
+          "text": "Elevated ACTH from adrenal insufficiency"
+        },
+        {
+          "label": "C",
+          "text": "Hyperinsulinemia due to insulin resistance"
+        },
+        {
+          "label": "D",
+          "text": "Iron deposition from hereditary hemochromatosis"
+        },
+        {
+          "label": "E",
+          "text": "Reduced thyroid hormone from thyroiditis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The photos show velvety, thickened, hyperpigmented skin in the axillary folds: acanthosis nigricans. The lecture presents it as a clinical marker of insulin resistance; high insulin levels stimulate keratinocyte and fibroblast growth (via IGF-1 receptors) in skin folds.",
+        "whyCorrect": "Acanthosis nigricans signals compensatory hyperinsulinemia from insulin resistance, the core defect in type 2 diabetes and prediabetes.",
+        "whyWrongByChoice": {
+          "A": "Beta-cell autoimmunity (type 1 diabetes) causes insulin deficiency, not the hyperinsulinemia that drives these skin changes.",
+          "B": "ACTH excess in Addison disease causes diffuse hyperpigmentation (creases, mucosa, scars) without the velvety thickened plaques seen here.",
+          "D": "Hemochromatosis gives diffuse bronze skin, not velvety thickening confined to skin folds.",
+          "E": "Hypothyroidism causes dry, coarse skin and myxedema, not velvety hyperpigmented plaques in the folds."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-25-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_25.json"
     },
     {
       "id": "en27-001",

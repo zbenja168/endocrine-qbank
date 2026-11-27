@@ -1139,6 +1139,100 @@
       "tier": "core"
     },
     {
+      "id": "endopic-20-01",
+      "topicId": "adrenal-insufficiency-cushing-syndrome-and-cushing-disease",
+      "topicName": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+      "stem": "A 57-year-old woman has had a year of fatigue, weight loss and lightheadedness on standing. Photographs of her face (A) and hands (B; the far-right hand is a healthy control) are shown. Panel C shows her hands after a year of treatment. Which hormone pattern was most likely present before treatment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cortisol high, ACTH high, renin low"
+        },
+        {
+          "label": "B",
+          "text": "Cortisol high, ACTH low, renin low"
+        },
+        {
+          "label": "C",
+          "text": "Cortisol low, ACTH high, renin high"
+        },
+        {
+          "label": "D",
+          "text": "Cortisol low, ACTH low, renin high"
+        },
+        {
+          "label": "E",
+          "text": "Cortisol low, ACTH low, renin normal"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The face is diffusely darkened, and the palmar creases are hyperpigmented compared with the control hand; the pigmentation resolved with replacement therapy (C). Hyperpigmentation localizes adrenal insufficiency to the adrenal cortex itself (Addison disease, here autoimmune). Low cortisol removes feedback, so ACTH rises. Glomerulosa failure lowers aldosterone, so renin rises.",
+        "whyCorrect": "Primary adrenal insufficiency gives low cortisol, high ACTH, and low aldosterone with high renin. POMC-derived melanocortin signaling from the excess ACTH darkens skin, palmar creases, scars and mucosa.",
+        "whyWrongByChoice": {
+          "A": "High cortisol with high ACTH is ACTH-dependent Cushing syndrome, which causes weight gain and hypertension, not weight loss and orthostasis.",
+          "B": "High cortisol with low ACTH is ACTH-independent (adrenal or exogenous) Cushing syndrome. Suppressed ACTH would not cause pigmentation.",
+          "D": "Low ACTH points to central insufficiency, and with intact RAAS regulation renin would not be driven up. Low ACTH also cannot cause hyperpigmentation.",
+          "E": "This is secondary or tertiary adrenal insufficiency. ACTH is low, so the skin is not hyperpigmented, and aldosterone is usually preserved."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-20-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_20.json"
+    },
+    {
+      "id": "endopic-20-02",
+      "topicId": "adrenal-insufficiency-cushing-syndrome-and-cushing-disease",
+      "topicName": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+      "stem": "The photographs (A–F) show patients with a chronic endocrine disorder. The skin changes in panels E and F are best explained by which mechanism?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Androgen-driven sebaceous gland hyperplasia"
+        },
+        {
+          "label": "B",
+          "text": "Melanocortin-1 receptor activation by excess ACTH"
+        },
+        {
+          "label": "C",
+          "text": "Mineralocorticoid-driven interstitial fluid retention"
+        },
+        {
+          "label": "D",
+          "text": "Protein catabolism thinning the dermis"
+        },
+        {
+          "label": "E",
+          "text": "Thrombocytopenia from marrow suppression"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The panels show Cushing syndrome: moon face (A), dorsocervical fat pad (B), centripetal obesity with thin limbs (C), easy bruising after minor trauma (E) and wide violaceous striae (F). Cortisol is catabolic: it breaks down protein and thins dermal collagen. Fragile skin and vessels bruise easily, and the thinned dermis tears into wide purple striae.",
+        "whyCorrect": "The lecture lists thin skin, easy bruising, poor wound healing and wide violaceous striae as catabolic effects of cortisol excess. Together with proximal myopathy, they are among the most discriminating features of Cushing syndrome.",
+        "whyWrongByChoice": {
+          "A": "Androgen excess can cause acne and hirsutism, but it does not thin the dermis or cause bruising and striae.",
+          "B": "Melanocortin signaling from high ACTH causes hyperpigmentation (as in panel D), not bruising or striae.",
+          "C": "Mineralocorticoid-like effects of cortisol contribute to hypertension and hypokalemia, not to dermal thinning.",
+          "E": "Platelet counts are normal or high in hypercortisolism. The bruising comes from fragile skin and vessels, not from thrombocytopenia."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-20-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_20.json"
+    },
+    {
       "id": "en22-001",
       "stem": "A 44-year-old woman is evaluated for six months of episodic headaches, palpitations, tremor, and drenching sweats accompanied by blood pressures as high as 210/120 mm Hg. A catecholamine-producing tumor is suspected. Which of the following enzymes catalyzes the rate-limiting step in the synthesis of the hormones responsible for her symptoms?",
       "choices": [

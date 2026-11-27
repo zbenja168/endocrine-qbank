@@ -37,11 +37,11 @@
           "id": "histology-of-the-endocrine-system",
           "name": "Histology of the Endocrine System",
           "sourceFile": "Endocrine Brick 5",
-          "coreCount": 12,
+          "coreCount": 15,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 15,
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "anatomy-of-the-endocrine-system",
@@ -86,11 +86,11 @@
           "id": "hyperpituitarism",
           "name": "Hyperpituitarism",
           "sourceFile": "Endocrine Brick 8",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "hypopituitarism",
@@ -106,11 +106,11 @@
           "id": "growth-hormone-deficiency-and-excess",
           "name": "Growth Hormone Deficiency and Excess",
           "sourceFile": "Endocrine Brick 7",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 1,
@@ -194,11 +194,11 @@
           "id": "multiple-endocrine-neoplasia-syndromes",
           "name": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
           "sourceFile": "Endocrine Brick 15",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 2,
@@ -213,11 +213,11 @@
           "id": "hyperparathyroidism",
           "name": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
           "sourceFile": "Endocrine Brick 18",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "hypoparathyroidism",
@@ -262,11 +262,11 @@
           "id": "adrenal-insufficiency-cushing-syndrome-and-cushing-disease",
           "name": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
           "sourceFile": "Endocrine Brick 20",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "catecholamine-excess-pheochromocytoma-and-paraganglioma",
@@ -301,31 +301,31 @@
           "id": "structure-and-function-of-the-endocrine-pancreas",
           "name": "Structure and Function of the Endocrine Pancreas",
           "sourceFile": "Endocrine Brick 23",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "type-1-diabetes-mellitus",
           "name": "Type 1 Diabetes Mellitus (T1DM)",
           "sourceFile": "Endocrine Brick 24",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "type-2-diabetes-mellitus",
           "name": "Type 2 Diabetes Mellitus (T2D)",
           "sourceFile": "Endocrine Brick 25",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "treatment-of-diabetes-with-glucose-lowering-agents",
@@ -350,11 +350,11 @@
           "id": "adrenal-masses-incidentaloma-functional-workup-and-adrenal-tumors",
           "name": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
           "sourceFile": "Endocrine Brick 28",
-          "coreCount": 12,
+          "coreCount": 14,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 14,
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "hypoglycemia",
@@ -380,11 +380,11 @@
           "id": "chronic-complications-of-diabetes-mellitus",
           "name": "Chronic Complications of Diabetes Mellitus",
           "sourceFile": "Endocrine Brick 30",
-          "coreCount": 12,
+          "coreCount": 13,
           "extraCount": 0,
-          "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "questionCount": 13,
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 3,
@@ -421,5 +421,5 @@
       "weekSubtitle": ""
     }
   ],
-  "totalQuestions": 396
+  "totalQuestions": 413
 }

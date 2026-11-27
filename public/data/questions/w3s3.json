@@ -571,6 +571,100 @@
       "tier": "core"
     },
     {
+      "id": "endopic-28-01",
+      "topicId": "adrenal-masses-incidentaloma-functional-workup-and-adrenal-tumors",
+      "topicName": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+      "stem": "A 52-year-old woman has an unenhanced abdominal CT for suspected nephrolithiasis. An incidental left adrenal mass (arrow) is found. Which diagnosis do these imaging findings most strongly support?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adrenal metastasis"
+        },
+        {
+          "label": "B",
+          "text": "Adrenal myelolipoma"
+        },
+        {
+          "label": "C",
+          "text": "Adrenocortical carcinoma"
+        },
+        {
+          "label": "D",
+          "text": "Lipid-rich adrenocortical adenoma"
+        },
+        {
+          "label": "E",
+          "text": "Pheochromocytoma"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "The well-circumscribed adrenal mass has regions as dark as the subcutaneous and retroperitoneal fat, meaning macroscopic fat with negative attenuation. Per the lecture, visible macroscopic fat on CT strongly supports myelolipoma, a benign lesion of mature adipose tissue and hematopoietic elements. Hormone screening still follows clinical context.",
+        "whyCorrect": "Macroscopic fat (fat-density attenuation, often below -30 HU) within an adrenal mass is the signature of myelolipoma.",
+        "whyWrongByChoice": {
+          "A": "Metastases are heterogeneous, hypercellular soft-tissue lesions without intralesional fat.",
+          "C": "Adrenocortical carcinoma is typically large and heterogeneous with necrosis, hemorrhage or calcification, not macroscopic fat.",
+          "D": "A lipid-rich adenoma contains intracellular lipid: a homogeneous nodule at about 10 HU or less, not visible fat-density regions.",
+          "E": "Pheochromocytoma is a soft-tissue mass that enhances avidly and is T2-bright; it does not contain macroscopic fat."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-28-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_28.json"
+    },
+    {
+      "id": "endopic-28-02",
+      "topicId": "adrenal-masses-incidentaloma-functional-workup-and-adrenal-tumors",
+      "topicName": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+      "stem": "A 58-year-old man has 3 months of left flank fullness and early satiety. He has no known cancer, and plasma free metanephrines are normal. Contrast-enhanced CT images (coronal, top; axial, bottom) are shown. Which lesion is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Adrenal hemorrhage"
+        },
+        {
+          "label": "B",
+          "text": "Adrenal myelolipoma"
+        },
+        {
+          "label": "C",
+          "text": "Adrenocortical carcinoma"
+        },
+        {
+          "label": "D",
+          "text": "Lipid-rich adrenocortical adenoma"
+        },
+        {
+          "label": "E",
+          "text": "Simple adrenal cyst"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The CT shows a very large, heterogeneous left adrenal mass that displaces nearby organs, with coarse calcifications (top) and a low-attenuation necrotic center (asterisk, bottom). The lecture lists large size, heterogeneity, necrosis, calcification and invasion as the features that suggest adrenocortical carcinoma and call for endocrine and surgical evaluation.",
+        "whyCorrect": "Large size, heterogeneity, central necrosis and calcification are the imaging hallmarks of adrenocortical carcinoma; normal metanephrines and no known primary make pheochromocytoma and metastasis less likely.",
+        "whyWrongByChoice": {
+          "A": "Adrenal hemorrhage gives a round hematoma that does not enhance, usually after trauma, anticoagulation or sepsis. It lacks the heterogeneous enhancing tissue and calcifications seen here.",
+          "B": "Myelolipoma is identified by macroscopic fat, which this soft-tissue mass lacks.",
+          "D": "A lipid-rich adenoma is small (usually under 4 cm), homogeneous and low-attenuation, with no necrosis or calcification.",
+          "E": "A simple cyst is thin-walled with homogeneous fluid content; it has no enhancing heterogeneous tissue."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-28-02.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_28.json"
+    },
+    {
       "id": "en31-001",
       "stem": "A 60-year-old woman with type 2 diabetes mellitus treated with glyburide comes to the clinic after three episodes of a racing heart, sweating, and dizziness over the past week. The episodes occur in the morning before she eats. During one episode her plasma glucose was 42 mg/dL. Kidney, liver, thyroid, and morning cortisol studies are all normal. She reports that when a fingerstick reading looked high last week, she took an extra dose of her pill. Which of the following is the most likely cause of her hypoglycemia?",
       "choices": [
@@ -2297,6 +2391,53 @@
       "topicId": "chronic-complications-of-diabetes-mellitus",
       "topicName": "Chronic Complications of Diabetes Mellitus",
       "tier": "core"
+    },
+    {
+      "id": "endopic-30-01",
+      "topicId": "chronic-complications-of-diabetes-mellitus",
+      "topicName": "Chronic Complications of Diabetes Mellitus",
+      "stem": "A 63-year-old man with 25 years of poorly controlled type 2 diabetes has the foot shown in the photograph (top) and lateral radiograph (bottom). Which process is the primary driver of this deformity?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Critical ischemia from tibial artery atherosclerosis"
+        },
+        {
+          "label": "B",
+          "text": "Hematogenous seeding of tarsal bones by S. aureus"
+        },
+        {
+          "label": "C",
+          "text": "Repetitive unnoticed microtrauma after sensory loss"
+        },
+        {
+          "label": "D",
+          "text": "Rupture of the posterior tibial tendon"
+        },
+        {
+          "label": "E",
+          "text": "Urate crystal deposition in the midfoot joints"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "The photo and radiograph show collapse of the midfoot arch into a convex, rocker-bottom sole (dashed line), with disorganized, fragmented tarsal bones: Charcot neuroarthropathy. The lecture explains that loss of protective sensation from diabetic peripheral neuropathy lets repetitive microtrauma go unnoticed, which starts a self-perpetuating cycle of bone resorption, fracture and joint collapse.",
+        "whyCorrect": "Charcot foot is a destructive neuropathic arthropathy. Without pain and proprioception, the patient keeps loading injured joints, and they progressively collapse.",
+        "whyWrongByChoice": {
+          "A": "Ischemia from peripheral artery disease causes rest pain, ulcers and gangrene, not arch collapse with tarsal joint destruction.",
+          "B": "Osteomyelitis in diabetic feet usually spreads from an adjacent ulcer, and it does not produce this diffuse midfoot collapse.",
+          "D": "Posterior tibial tendon rupture causes a flexible flatfoot without fragmentation and disorganization of the tarsal bones.",
+          "E": "Gout causes episodic painful monoarthritis (often the first MTP joint) with punched-out erosions, not rocker-bottom collapse."
+        }
+      },
+      "difficulty": "medium",
+      "tier": "core",
+      "hy": true,
+      "imageRef": "endopic-30-01.jpg",
+      "tags": [
+        "picture"
+      ],
+      "source": "authored/endocrine-qbank/brick_30.json"
     }
   ]
 }
