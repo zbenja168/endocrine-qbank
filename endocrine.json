@@ -1,0 +1,320 @@
+{
+ "course": "Endocrine",
+ "whole": {
+  "file": "endocrine.apkg",
+  "cards": 978,
+  "mb": 19.9
+ },
+ "weeks": [
+  {
+   "file": "endocrine/week-1.apkg",
+   "cards": 293,
+   "mb": 11.0,
+   "week": 1,
+   "sessions": [
+    {
+     "file": "endocrine/week-1-session-1.apkg",
+     "cards": 30,
+     "mb": 0.2,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-01.apkg",
+       "cards": 30,
+       "mb": 0.2,
+       "title": "Functional Endocrine Pathways"
+      }
+     ]
+    },
+    {
+     "file": "endocrine/week-1-session-2.apkg",
+     "cards": 179,
+     "mb": 10.3,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-02.apkg",
+       "cards": 49,
+       "mb": 4.1,
+       "title": "Anatomy of the Endocrine System"
+      },
+      {
+       "file": "endocrine/lecture-03.apkg",
+       "cards": 31,
+       "mb": 0.6,
+       "title": "Development of the Endocrine System"
+      },
+      {
+       "file": "endocrine/lecture-04.apkg",
+       "cards": 31,
+       "mb": 1.1,
+       "title": "Hypothalamic-Pituitary (H-P) Axis 1"
+      },
+      {
+       "file": "endocrine/lecture-05.apkg",
+       "cards": 38,
+       "mb": 4.6,
+       "title": "Histology of the Endocrine System"
+      },
+      {
+       "file": "endocrine/lecture-06.apkg",
+       "cards": 30,
+       "mb": 0.1,
+       "title": "Normal Growth and Sexual Development"
+      }
+     ]
+    },
+    {
+     "file": "endocrine/week-1-session-3.apkg",
+     "cards": 84,
+     "mb": 0.6,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-07.apkg",
+       "cards": 29,
+       "mb": 0.3,
+       "title": "Growth Hormone Deficiency and Excess"
+      },
+      {
+       "file": "endocrine/lecture-08.apkg",
+       "cards": 25,
+       "mb": 0.3,
+       "title": "Hyperpituitarism"
+      },
+      {
+       "file": "endocrine/lecture-09.apkg",
+       "cards": 30,
+       "mb": 0.2,
+       "title": "Hypopituitarism"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "endocrine/week-2.apkg",
+   "cards": 266,
+   "mb": 3.4,
+   "week": 2,
+   "sessions": [
+    {
+     "file": "endocrine/week-2-session-1.apkg",
+     "cards": 83,
+     "mb": 1.1,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-10.apkg",
+       "cards": 28,
+       "mb": 0.5,
+       "title": "Hyperthyroidism and Thyroid Storm"
+      },
+      {
+       "file": "endocrine/lecture-11.apkg",
+       "cards": 29,
+       "mb": 0.5,
+       "title": "Hypothyroidism: Primary and Central Patterns, Hashimoto Thyroiditis, and Myxedema Coma"
+      },
+      {
+       "file": "endocrine/lecture-12.apkg",
+       "cards": 26,
+       "mb": 0.2,
+       "title": "Thyroid Hormone Synthesis, Regulation, and Testing"
+      }
+     ]
+    },
+    {
+     "file": "endocrine/week-2-session-2.apkg",
+     "cards": 104,
+     "mb": 2.0,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-13.apkg",
+       "cards": 23,
+       "mb": 0.6,
+       "title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma"
+      },
+      {
+       "file": "endocrine/lecture-14.apkg",
+       "cards": 25,
+       "mb": 0.6,
+       "title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease"
+      },
+      {
+       "file": "endocrine/lecture-15.apkg",
+       "cards": 30,
+       "mb": 0.4,
+       "title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4"
+      },
+      {
+       "file": "endocrine/lecture-16.apkg",
+       "cards": 26,
+       "mb": 0.5,
+       "title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology"
+      }
+     ]
+    },
+    {
+     "file": "endocrine/week-2-session-3.apkg",
+     "cards": 79,
+     "mb": 0.5,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-17.apkg",
+       "cards": 30,
+       "mb": 0.2,
+       "title": "Endocrine Bone Disorders"
+      },
+      {
+       "file": "endocrine/lecture-18.apkg",
+       "cards": 27,
+       "mb": 0.2,
+       "title": "Hyperparathyroidism: Primary, Secondary, and Tertiary"
+      },
+      {
+       "file": "endocrine/lecture-19.apkg",
+       "cards": 22,
+       "mb": 0.1,
+       "title": "Hypoparathyroidism"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "endocrine/week-3.apkg",
+   "cards": 365,
+   "mb": 5.5,
+   "week": 3,
+   "sessions": [
+    {
+     "file": "endocrine/week-3-session-1.apkg",
+     "cards": 93,
+     "mb": 1.8,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-20.apkg",
+       "cards": 30,
+       "mb": 0.6,
+       "title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction"
+      },
+      {
+       "file": "endocrine/lecture-21.apkg",
+       "cards": 32,
+       "mb": 1.0,
+       "title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies"
+      },
+      {
+       "file": "endocrine/lecture-22.apkg",
+       "cards": 31,
+       "mb": 0.3,
+       "title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma"
+      }
+     ]
+    },
+    {
+     "file": "endocrine/week-3-session-2.apkg",
+     "cards": 155,
+     "mb": 2.2,
+     "session": 2,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-23.apkg",
+       "cards": 38,
+       "mb": 0.9,
+       "title": "Structure and Function of the Endocrine Pancreas"
+      },
+      {
+       "file": "endocrine/lecture-24.apkg",
+       "cards": 30,
+       "mb": 0.4,
+       "title": "Type 1 Diabetes Mellitus (T1DM)"
+      },
+      {
+       "file": "endocrine/lecture-25.apkg",
+       "cards": 28,
+       "mb": 0.3,
+       "title": "Type 2 Diabetes Mellitus (T2D)"
+      },
+      {
+       "file": "endocrine/lecture-26.apkg",
+       "cards": 29,
+       "mb": 0.5,
+       "title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus"
+      },
+      {
+       "file": "endocrine/lecture-27.apkg",
+       "cards": 30,
+       "mb": 0.3,
+       "title": "Treatment of Diabetes with Glucose-Lowering Agents"
+      }
+     ]
+    },
+    {
+     "file": "endocrine/week-3-session-3.apkg",
+     "cards": 117,
+     "mb": 1.6,
+     "session": 3,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-28.apkg",
+       "cards": 30,
+       "mb": 1.0,
+       "title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors"
+      },
+      {
+       "file": "endocrine/lecture-29.apkg",
+       "cards": 30,
+       "mb": 0.2,
+       "title": "Diabetic Ketoacidosis (DKA) and Hyperosmolar Hyperglycemic State (HHS)"
+      },
+      {
+       "file": "endocrine/lecture-30.apkg",
+       "cards": 30,
+       "mb": 0.5,
+       "title": "Chronic Complications of Diabetes Mellitus"
+      },
+      {
+       "file": "endocrine/lecture-31.apkg",
+       "cards": 27,
+       "mb": 0.1,
+       "title": "Hypoglycemia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "endocrine/week-4.apkg",
+   "cards": 54,
+   "mb": 0.3,
+   "week": 4,
+   "sessions": [
+    {
+     "file": "endocrine/week-4-session-1.apkg",
+     "cards": 54,
+     "mb": 0.3,
+     "session": 1,
+     "lectures": [
+      {
+       "file": "endocrine/lecture-32.apkg",
+       "cards": 30,
+       "mb": 0.3,
+       "title": "Obesity and Metabolic Syndrome"
+      },
+      {
+       "file": "endocrine/lecture-33.apkg",
+       "cards": 24,
+       "mb": 0.1,
+       "title": "Fighting the Diabetes Epidemic: Partnering with Patients for Better Outcomes"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
